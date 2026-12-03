@@ -1,0 +1,18 @@
+{
+  "site": "baliyogshala",
+  "industry": "yoga-school",
+  "style": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#12 Organic Modernism"],
+    "layout": ["#63 Split-Screen Layout"],
+    "interaction": ["#72 Scroll-Triggered Animation Design"]
+  },
+  "fonts": ["Noto Serif"],
+  "palette": ["#20b2b4", "#525252", "#f3f5f2", "#123b3d"],
+  "hero": "split first screen: quiet ivory editorial copy panel beside a full-height three-image crossfade, with a wide community photograph beneath both",
+  "sections": ["split cinematic hero", "three-photo manifesto strip", "editorial training index with shared photo", "asymmetric curriculum mosaic", "teacher portrait editorial rows", "equal-size gallery wall", "food and stay split panels", "review deck", "contact composer", "compact footer"],
+  "motifs": ["the tapered arc and circular bindu from the Bali Yogshala logo"],
+  "components": ["HeroCrossfade", "TrainingExplorer", "CurriculumMosaic", "EnquiryComposer", "FooterHeight"],
+  "header": "sticky white, original logo left, concise menu centre, apply action right",
+  "footer": "two-line deep teal footer with equal-size navigation links"
+}

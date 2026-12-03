@@ -1,0 +1,192 @@
+{
+  "hero-1": {
+    "src": "/images/hero-1-1440.webp",
+    "width": 1440,
+    "height": 727,
+    "sources": [
+      {
+        "media": "(max-width: 700px)",
+        "src": "/images/hero-1-mobile.webp"
+      },
+      {
+        "media": "(min-width: 1600px)",
+        "src": "/images/hero-1-1920.webp"
+      }
+    ]
+  },
+  "hero-2": {
+    "src": "/images/hero-2-1440.webp",
+    "width": 1440,
+    "height": 727,
+    "sources": [
+      {
+        "media": "(max-width: 700px)",
+        "src": "/images/hero-2-mobile.webp"
+      },
+      {
+        "media": "(min-width: 1600px)",
+        "src": "/images/hero-2-1920.webp"
+      }
+    ]
+  },
+  "hero-3": {
+    "src": "/images/hero-3-1440.webp",
+    "width": 1440,
+    "height": 727,
+    "sources": [
+      {
+        "media": "(max-width: 700px)",
+        "src": "/images/hero-3-mobile.webp"
+      },
+      {
+        "media": "(min-width: 1600px)",
+        "src": "/images/hero-3-1920.webp"
+      }
+    ]
+  },
+  "about-1": {
+    "src": "/images/about-1.webp",
+    "width": 900,
+    "height": 600
+  },
+  "about-2": {
+    "src": "/images/about-2.webp",
+    "width": 900,
+    "height": 600
+  },
+  "about-3": {
+    "src": "/images/about-3.webp",
+    "width": 900,
+    "height": 600
+  },
+  "course-100": {
+    "src": "/images/course-100.webp",
+    "width": 546,
+    "height": 568
+  },
+  "course-200": {
+    "src": "/images/course-200.webp",
+    "width": 546,
+    "height": 568
+  },
+  "course-300": {
+    "src": "/images/course-300.webp",
+    "width": 546,
+    "height": 568
+  },
+  "teacher-sachin": {
+    "src": "/images/teacher-sachin.webp",
+    "width": 500,
+    "height": 500
+  },
+  "teacher-sunil": {
+    "src": "/images/teacher-sunil.webp",
+    "width": 500,
+    "height": 500
+  },
+  "teacher-ashish": {
+    "src": "/images/teacher-ashish.webp",
+    "width": 720,
+    "height": 646
+  },
+  "retreat-5": {
+    "src": "/images/retreat-5.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "retreat-7": {
+    "src": "/images/retreat-7.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "practice-ashtanga": {
+    "src": "/images/practice-ashtanga.webp",
+    "width": 800,
+    "height": 533
+  },
+  "practice-asana": {
+    "src": "/images/practice-asana.webp",
+    "width": 800,
+    "height": 533
+  },
+  "practice-meditation": {
+    "src": "/images/practice-meditation.webp",
+    "width": 800,
+    "height": 533
+  },
+  "practice-anatomy": {
+    "src": "/images/practice-anatomy.webp",
+    "width": 800,
+    "height": 533
+  },
+  "practice-pranayama": {
+    "src": "/images/practice-pranayama.webp",
+    "width": 800,
+    "height": 533
+  },
+  "practice-teaching": {
+    "src": "/images/practice-teaching.webp",
+    "width": 800,
+    "height": 533
+  },
+  "gallery-1": {
+    "src": "/images/gallery-1.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "gallery-2": {
+    "src": "/images/gallery-2.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "gallery-3": {
+    "src": "/images/gallery-3.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "gallery-4": {
+    "src": "/images/gallery-4.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "gallery-5": {
+    "src": "/images/gallery-5.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "gallery-6": {
+    "src": "/images/gallery-6.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "gallery-7": {
+    "src": "/images/gallery-7.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "gallery-8": {
+    "src": "/images/gallery-8.webp",
+    "width": 1000,
+    "height": 600
+  },
+  "food-1": {
+    "src": "/images/food-1.webp",
+    "width": 650,
+    "height": 450
+  },
+  "food-2": {
+    "src": "/images/food-2.webp",
+    "width": 650,
+    "height": 450
+  },
+  "stay-1": {
+    "src": "/images/stay-1.webp",
+    "width": 650,
+    "height": 450
+  },
+  "stay-6": {
+    "src": "/images/stay-6.webp",
+    "width": 650,
+    "height": 450
+  }
+}

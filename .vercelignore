@@ -1,0 +1,16 @@
+.git
+.github
+.next
+.source-assets
+audit
+docs
+node_modules
+qa
+qa-live
+design-backups
+.env*
+*.log
+*.tsbuildinfo
+content-review.md
+design-proposal.json
+a-eweb.profile.json

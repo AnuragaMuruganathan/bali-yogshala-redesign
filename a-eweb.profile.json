@@ -1,0 +1,54 @@
+{
+  "site": "baliyogshala",
+  "originalUrl": "https://baliyogshala.com/",
+  "originalDomain": "baliyogshala.com",
+  "siteType": "multi-page",
+  "industry": "yoga-school",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Noto Serif (closest original-site match to the English logo wordmark)",
+    "allowed": ["Noto Serif"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#20b2b4", "#525252"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.25,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": false,
+    "exemptSelectors": [".course-detail", ".retreat-detail"]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#101 Luxury Editorial",
+    "supporting": ["#12 Organic Modernism"],
+    "layout": ["#63 Split-Screen Layout"],
+    "interaction": ["#72 Scroll-Triggered Animation Design"]
+  },
+  "notes": [
+    "Section-to-section gap is 0px per the user's maximum 5px instruction; internal gutters remain readable.",
+    "No deployment or external project configuration changes are authorised."
+  ]
+}
